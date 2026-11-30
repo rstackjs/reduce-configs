@@ -25,11 +25,11 @@
     "bump": "pnpm version -m \"release: v%s\""
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "rstack": "^0.9.5",
     "typescript": "7.0.2"
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.23.0",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
